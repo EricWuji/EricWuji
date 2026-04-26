@@ -25,7 +25,7 @@ I am a Software Engineering undergraduate at **Dalian University of Technology (
     * 🥉 Bronze Medal, The 50th ICPC EC Final
 
 ### 🛠️ Open Source & Projects
-* **[verl](https://github.com/verl-project/verl):** Active contributor focusing on high-performance RLHF frameworks. Recently implemented group sticky global load balancing to enhacing prefix cache hit rate.
+* **[verl](https://github.com/verl-project/verl):** Active contributor focusing on high-performance RLHF frameworks. Recently implemented group sticky global load balancing to enhacing prefix cache hit rate. You can know more information by click [here](https://github.com/verl-project/verl/pull/6122)
 
 ---
 
